@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander - Révélation WW</title>
+    <meta name="description" content="Commandez nos vins d'exception élevés en barriques de whisky. Une expérience unique à votre portée.">
+    <link rel="icon" type="image/png" href="assets/logo.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .command-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('assets/command-hero.webp') no-repeat center center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-bottom: 80px;
+            position: relative;
+        }
+        
+        .command-hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+        }
+        
+        .command-hero .subtitle {
+            font-size: 1.8rem;
+            font-style: italic;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .command-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .command-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+        
+        .contact-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin: 60px 0;
+        }
+        
+        .contact-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            padding: 50px 40px;
+            background-color: var(--content-bg);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        body.dark-mode .contact-card {
+            background-color: var(--dm-content-bg);
+        }
+        
+        .contact-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gold-gradient);
+            z-index: -1;
+        }
+        
+        body.dark-mode .contact-card:before {
+            background: linear-gradient(135deg, var(--dm-primary-gold) 0%, var(--dm-light-gold) 100%);
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .contact-card h3 {
+            color: var(--primary-gold);
+            font-size: 2rem;
+            margin-bottom: 25px;
+        }
+        
+        body.dark-mode .contact-card h3 {
+            color: var(--dm-primary-gold);
+        }
+        
+        .contact-card p {
+            margin: 15px 0;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .contact-card a {
+            color: var(--primary-gold);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        
+        body.dark-mode .contact-card a {
+            color: var(--dm-primary-gold);
+        }
+        
+        .contact-card a:hover {
+            color: var(--dark-gold);
+            text-decoration: underline;
+        }
+        
+        body.dark-mode .contact-card a:hover {
+            color: var(--dm-light-gold);
+        }
+        
+        .contact-icon {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 25px;
+        }
+        
+        body.dark-mode .contact-icon {
+            color: var(--dm-primary-gold);
+        }
+        
+        .alternative-contact {
+            text-align: center;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-top: 60px;
+            color: var(--secondary-text);
+        }
+        
+        body.dark-mode .alternative-contact {
+            color: var(--dm-secondary-text);
+        }
+        
+        .back-to-home {
+            text-align: center;
+            margin: 80px 0 40px;
+        }
+        
+        .back-to-home a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 18px 40px;
+            background: var(--gold-gradient);
+            color: var(--light-text);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .back-to-home a:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--dark-gold) 0%, var(--primary-gold) 100%);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        body.dark-mode .back-to-home a:before {
+            background: linear-gradient(135deg, var(--dm-dark-gold) 0%, var(--dm-primary-gold) 100%);
+        }
+        
+        .back-to-home a:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .back-to-home a:hover:before {
+            opacity: 1;
+        }
+        
+        /* Simplified Header */
+        .header {
+            display: flex;
+            justify-content: center;
+            padding: 30px 0;
+            background-color: var(--light-bg);
+            box-shadow: var(--shadow);
+        }
+        
+        body.dark-mode .header {
+            background-color: var(--dm-dark-bg);
+        }
+        
+        .logo-container img {
+            height: 80px;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-container img:hover {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .command-hero {
+                height: 50vh;
+            }
+            
+            .command-hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .command-hero .subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .contact-card {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="media/Logo/Logo Révélation WW Gold.png" alt="Révélation WW" class="pulse">
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="index.html"><img src="media/Logo/Logo Révélation WW Gold-01.png" alt="Révélation WW" id="header-logo"></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="command-hero">
+            <div>
+                <h1>Passer une Commande</h1>
+                <p class="subtitle">L'excellence à votre portée</p>
+            </div>
+        </section>
+        
+        <div class="command-container">
+            <div class="command-intro">
+                Pour commander nos vins d'exception ou pour toute question concernant nos millésimes, 
+                veuillez contacter directement l'un de nos fondateurs. Nous nous engageons à vous 
+                offrir un service personnalisé et des conseils avisés pour votre sélection.
+            </div>
+            
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Luc LEJAMBLE</h3>
+                    <p><i class="fas fa-phone" style="margin-right: 8px;"></i> 06 13 26 66 44</p>
+                    <p><i class="fas fa-envelope" style="margin-right: 8px;"></i> <a href="mailto:luc.lejamble@revelation-ww.com">luc.lejamble@revelation-ww.com</a></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Christophe CAPPE</h3>
+                    <p><i class="fas fa-phone" style="margin-right: 8px;"></i> 06 13 61 71 88</p>
+                    <p><i class="fas fa-envelope" style="margin-right: 8px;"></i> <a href="mailto:christophe.cappe@revelation-ww.com">christophe.cappe@revelation-ww.com</a></p>
+                </div>
+            </div>
+            
+            <p class="alternative-contact">
+                Vous pouvez également utiliser notre <a href="index.html#contact">formulaire de contact</a> 
+                sur la page principale pour toute demande d'information.
+            </p>
+            
+            <div class="back-to-home">
+                <a href="index.html"><i class="fas fa-arrow-left"></i> Retour à l'accueil</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <img src="media/Logo/Logo Révélation WW Gold-01.png" alt="Révélation WW">
+                <p>L'alchimie du vin et du whisky</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html#accueil">Accueil</a></li>
+                    <li><a href="index.html#philosophie">Philosophie</a></li>
+                    <li><a href="index.html#millesimes">Millésimes</a></li>
+                    <li><a href="index.html#experience">Expérience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="commande.html">Commander</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Alsace, France</p>
+                <p><i class="fas fa-phone"></i> +33 6 13 26 66 44</p>
+                <p><i class="fas fa-envelope"></i> contact@revelation-ww.com</p>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Abonnez-vous pour recevoir nos actualités et offres exclusives.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre email" required>
+                    <button type="submit" class="btn btn-newsletter">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-legal">
+                    <p>&copy; <span id="current-year"></span> Révélation WW. Tous droits réservés.</p>
+                    <a href="mentions.html">Mentions légales</a>
+                    <a href="#" id="cookie-settings">Préférences cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>Nous utilisons des cookies pour améliorer votre expérience sur notre site. En continuant votre navigation, vous acceptez notre <a href="mentions.html">politique de cookies</a>.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn btn-cookie">Accepter</button>
+                <button id="reject-cookies" class="btn btn-cookie btn-outline">Refuser</button>
+                <button id="customize-cookies" class="btn btn-cookie btn-outline">Personnaliser</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Preferences Modal -->
+    <div id="cookie-modal" class="cookie-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Préférences de cookies</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Nous utilisons différents types de cookies pour optimiser votre expérience sur notre site. Vous pouvez personnaliser vos préférences ci-dessous.</p>
+                
+                <div class="cookie-option">
+                    <div class="option-header">
+                        <h4>Cookies essentiels</h4>
+                        <label class="switch">
+                            <input type="checkbox" checked disabled>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p>Ces cookies sont nécessaires au bon fonctionnement du site et ne peuvent pas être désactivés.</p>
+                </div>
+                
+                <div class="cookie-option">
+                    <div class="option-header">
+                        <h4>Cookies analytiques</h4>
+                        <label class="switch">
+                            <input type="checkbox" id="analytics-cookies" checked>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p>Ces cookies nous permettent d'analyser l'utilisation du site pour améliorer nos services.</p>
+                </div>
+                
+                <div class="cookie-option">
+                    <div class="option-header">
+                        <h4>Cookies de marketing</h4>
+                        <label class="switch">
+                            <input type="checkbox" id="marketing-cookies">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p>Ces cookies sont utilisés pour personnaliser les publicités en fonction de vos intérêts.</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="save-preferences" class="btn btn-modal">Enregistrer les préférences</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

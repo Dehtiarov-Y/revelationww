@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions Légales - Révélation WW</title>
+    <meta name="description" content="Mentions légales du site Révélation WW - Vins élevés en barriques de whisky">
+    <link rel="icon" type="image/png" href="assets/logo.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .legal-hero {
+            height: 50vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('assets/legal-hero.webp') no-repeat center center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-bottom: 80px;
+        }
+        
+        .legal-hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+        }
+        
+        .legal-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px 80px;
+        }
+        
+        .legal-content {
+            background-color: var(--content-bg);
+            padding: 60px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        body.dark-mode .legal-content {
+            background-color: var(--dm-content-bg);
+        }
+        
+        .legal-content h2 {
+            text-align: left;
+            margin: 40px 0 20px;
+            font-size: 2rem;
+            color: var(--primary-gold);
+        }
+        
+        body.dark-mode .legal-content h2 {
+            color: var(--dm-primary-gold);
+        }
+        
+        .legal-content h2:after {
+            left: 0;
+            transform: none;
+        }
+        
+        .legal-content h3 {
+            margin: 30px 0 15px;
+            font-size: 1.5rem;
+            color: var(--text-color);
+        }
+        
+        body.dark-mode .legal-content h3 {
+            color: var(--dm-text-color);
+        }
+        
+        .legal-content p, .legal-content ul {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .legal-content ul {
+            padding-left: 20px;
+        }
+        
+        .legal-content li {
+            margin-bottom: 10px;
+        }
+        
+        .back-to-home {
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        .back-to-home a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 18px 40px;
+            background: var(--gold-gradient);
+            color: var(--light-text);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .back-to-home a:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--dark-gold) 0%, var(--primary-gold) 100%);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        body.dark-mode .back-to-home a:before {
+            background: linear-gradient(135deg, var(--dm-dark-gold) 0%, var(--dm-primary-gold) 100%);
+        }
+        
+        .back-to-home a:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .back-to-home a:hover:before {
+            opacity: 1;
+        }
+        
+        /* Simplified Header */
+        .header {
+            display: flex;
+            justify-content: center;
+            padding: 30px 0;
+            background-color: var(--light-bg);
+            box-shadow: var(--shadow);
+        }
+        
+        body.dark-mode .header {
+            background-color: var(--dm-dark-bg);
+        }
+        
+        .logo-container img {
+            height: 80px;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-container img:hover {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .legal-hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .legal-content {
+                padding: 30px;
+            }
+            
+            .legal-content h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">
+            <img src="media/Logo/Logo Révélation WW Gold.png" alt="Révélation WW" class="pulse">
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="index.html"><img src="media/Logo/Logo Révélation WW Gold-01.png" alt="Révélation WW" id="header-logo"></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="legal-hero">
+            <div>
+                <h1>Mentions Légales</h1>
+            </div>
+        </section>
+        
+        <div class="legal-container">
+            <div class="legal-content">
+                <h2>1. Informations sur l'éditeur du site</h2>
+                <p><strong>Nom de l'entreprise / Raison sociale :</strong> SAS Révélation WW</p>
+                <p><strong>Forme juridique :</strong> Société par Actions Simplifiée</p>
+                <p><strong>Adresse du siège social :</strong> [Adresse complète en Alsace]</p>
+                <p><strong>Numéro de téléphone :</strong> +33 6 13 26 66 44</p>
+                <p><strong>Adresse e-mail :</strong> contact@revelation-ww.com</p>
+                <p><strong>Capital social :</strong> [Montant] euros</p>
+                <p><strong>Numéro d'immatriculation au RCS :</strong> [Numéro RCS]</p>
+                <p><strong>Numéro de TVA intracommunautaire :</strong> [Numéro TVA]</p>
+                <p><strong>Directeur de la publication :</strong> Luc LEJAMBLE & Christophe CAPPE</p>
+
+                <h2>2. Hébergement du site</h2>
+                <p><strong>Nom de l'hébergeur :</strong> [Nom de votre hébergeur]</p>
+                <p><strong>Adresse de l'hébergeur :</strong> [Adresse de l'hébergeur]</p>
+                <p><strong>Numéro de téléphone de l'hébergeur :</strong> [Téléphone de l'hébergeur]</p>
+
+                <h2>3. Propriété intellectuelle</h2>
+                <p>L'ensemble de ce site relève de la législation française et internationale sur le droit d'auteur et la propriété intellectuelle. Tous les droits de reproduction sont réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques.</p>
+                <p>Le logo "Révélation WW" est une marque déposée. Toute reproduction non autorisée de cette marque, logos et signes distinctifs constitue une contrefaçon passible de sanctions pénales.</p>
+                <p>Les contenus (textes, images, vidéos, etc.) présents sur le site sont la propriété exclusive de Révélation WW ou de ses partenaires. Toute utilisation, reproduction ou diffusion sans autorisation écrite préalable est strictement interdite.</p>
+
+                <h2>4. Données personnelles</h2>
+                <p>Conformément à la loi "Informatique et Libertés" du 6 janvier 1978 modifiée et au Règlement Général sur la Protection des Données (RGPD) 2016/679, vous disposez des droits suivants sur vos données personnelles :</p>
+                <ul>
+                    <li>Droit d'accès et de rectification</li>
+                    <li>Droit à l'effacement (droit à l'oubli)</li>
+                    <li>Droit à la limitation du traitement</li>
+                    <li>Droit à la portabilité des données</li>
+                    <li>Droit d'opposition</li>
+                </ul>
+                <p>Pour exercer ces droits ou pour toute question relative au traitement de vos données, vous pouvez nous contacter à l'adresse suivante : contact@revelation-ww.com</p>
+                <p>Nous nous engageons à protéger vos données personnelles et à ne les utiliser que dans le cadre strict des finalités pour lesquelles elles ont été collectées (traitement des commandes, envoi de newsletters, etc.).</p>
+                
+                <h2>5. Cookies</h2>
+                <p>Ce site utilise des cookies pour améliorer l'expérience utilisateur. Un cookie est un petit fichier texte stocké sur votre ordinateur.</p>
+                <h3>Types de cookies utilisés :</h3>
+                <ul>
+                    <li><strong>Cookies essentiels :</strong> Nécessaires au bon fonctionnement du site</li>
+                    <li><strong>Cookies analytiques :</strong> Pour analyser l'utilisation du site et améliorer nos services</li>
+                    <li><strong>Cookies de préférences :</strong> Pour mémoriser vos choix (langue, thème, etc.)</li>
+                </ul>
+                <p>Vous pouvez configurer votre navigateur pour refuser les cookies, cependant cela pourrait affecter votre capacité à utiliser certaines fonctionnalités du site. En continuant votre navigation, vous acceptez notre utilisation des cookies conformément à notre politique.</p>
+
+                <h2>6. Limitation de responsabilité</h2>
+                <p>Révélation WW s'efforce d'assurer au mieux de ses possibilités, l'exactitude et la mise à jour des informations diffusées sur ce site, dont elle se réserve le droit de corriger, à tout moment et sans préavis, le contenu.</p>
+                <p>Toutefois, Révélation WW ne peut garantir l'exactitude, la précision ou l'exhaustivité des informations mises à disposition sur ce site. En conséquence, l'entreprise décline toute responsabilité :</p>
+                <ul>
+                    <li>Pour toute imprécision, inexactitude ou omission concernant les informations disponibles sur le site</li>
+                    <li>Pour tous dommages résultant d'une intrusion frauduleuse d'un tiers ayant entraîné une modification des informations mises à disposition sur le site</li>
+                    <li>Et plus généralement pour tous dommages, directs ou indirects, quelles qu'en soient les causes, origines, natures ou conséquences, provoqués à raison de l'accès de quiconque au site ou de l'impossibilité d'y accéder</li>
+                </ul>
+                <p>Les liens hypertextes mis en place dans le cadre du présent site web en direction d'autres ressources présentes sur le réseau Internet ne sauraient engager la responsabilité de Révélation WW.</p>
+
+                <h2>7. Droit applicable et juridiction compétente</h2>
+                <p>Les présentes mentions légales sont régies par le droit français. En cas de litige, et après échec de toute tentative de recherche d'une solution amiable, les tribunaux français seront seuls compétents.</p>
+                
+                <div class="back-to-home">
+                    <a href="index.html"><i class="fas fa-arrow-left"></i> Retour à l'accueil</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <img src="media/Logo/Logo Révélation WW Gold-01.png" alt="Révélation WW">
+                <p>L'alchimie du vin et du whisky</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html#accueil">Accueil</a></li>
+                    <li><a href="index.html#philosophie">Philosophie</a></li>
+                    <li><a href="index.html#millesimes">Millésimes</a></li>
+                    <li><a href="index.html#experience">Expérience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="commande.html">Commander</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Nœux-les-Mines, France</p>
+                <p><i class="fas fa-phone"></i> +33 6 13 26 66 44</p>
+                <p><i class="fas fa-envelope"></i> contact@revelation-ww.com</p>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Abonnez-vous pour recevoir nos actualités et offres exclusives.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre email" required>
+                    <button type="submit" class="btn btn-newsletter">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-legal">
+                    <p>&copy; <span id="current-year"></span> Révélation WW. Tous droits réservés.</p>
+                    <a href="mentions.html" class="active">Mentions légales</a>
+                    <a href="#" id="cookie-settings">Préférences cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>Nous utilisons des cookies pour améliorer votre expérience sur notre site. En continuant votre navigation, vous acceptez notre <a href="mentions.html">politique de cookies</a>.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn btn-cookie">Accepter</button>
+                <button id="reject-cookies" class="btn btn-cookie btn-outline">Refuser</button>
+                <button id="customize-cookies" class="btn btn-cookie btn-outline">Personnaliser</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Preferences Modal -->
+    <div id="cookie-modal" class="cookie-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Préférences de cookies</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Nous utilisons différents types de cookies pour optimiser votre expérience sur notre site. Vous pouvez personnaliser vos préférences ci-dessous.</p>
+                
+                <div class="cookie-option">
+                    <div class="option-header">
+                        <h4>Cookies essentiels</h4>
+                        <label class="switch">
+                            <input type="checkbox" checked disabled>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p>Ces cookies sont nécessaires au bon fonctionnement du site et ne peuvent pas être désactivés.</p>
+                </div>
+                
+                <div class="cookie-option">
+                    <div class="option-header">
+                        <h4>Cookies analytiques</h4>
+                        <label class="switch">
+                            <input type="checkbox" id="analytics-cookies" checked>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p>Ces cookies nous permettent d'analyser l'utilisation du site pour améliorer nos services.</p>
+                </div>
+                
+                <div class="cookie-option">
+                    <div class="option-header">
+                        <h4>Cookies de marketing</h4>
+                        <label class="switch">
+                            <input type="checkbox" id="marketing-cookies">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p>Ces cookies sont utilisés pour personnaliser les publicités en fonction de vos intérêts.</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="save-preferences" class="btn btn-modal">Enregistrer les préférences</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
